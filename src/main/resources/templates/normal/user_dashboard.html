@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org"
+	th:replace="normal/base::Layout(~{::section})">
+<head>
+<meta charset="UTF-8">
+<title>This is home page</title>
+</head>
+<body>
+	<section>
+		<div class="userdb">
+			
+		
+		
+			<div class="container">
+			
+				<div class="card">
+				
+					
+					<div class="card-body my-5">
+					
+					
+						<div class="container text-center">
+						
+						
+							<img src="" style="height: 200px; width: 200px" class="my_profile_picture" th:src="@{'/img/contact_logo.png'}" alt="profile photo" />
+						
+						
+						</div>
+						
+						<h1 class="text-center mt-4 text-secondary font-italic font-weight-light">
+						
+							Start adding your contacts on cloud...
+						
+						</h1>
+						
+						<a th:href="@{/user/add-contact}" class="btn btn-primary btn-block text-uppercase mt-4" >Add New Contact</a>
+						
+						
+						
+						<p class="text-white text-center mt-4 ">
+						
+						
+						Contact Core is a web-based application developed to help users efficiently store, manage, and organize their personal and professional contacts in a secure digital environment
+						
+						
+						
+						
+						</p>
+						
+						<p class="text-white text-center ">
+						
+						The main objective of Contact Core is to replace traditional contact diaries with a smart online platform where users can securely save contact information and access it anytime. Each registered user gets a personalized dashboard where they can add, update, delete, search, and manage contacts easily.
+						
+						
+						</p>
+						
+						
+						
+					
+					</div>
+					
+					
+				</div>
+			
+			
+			</div>
+		
+		
+		
+			
+
+
+		</div>
+
+
+	</section>
+</body>
+</html>
